@@ -23,7 +23,7 @@ export function makeClient(token='', onUnauthorized=()=>{}, fetcher=globalThis.f
       })
     } catch (error) {
       if (error.name==='AbortError') throw error
-      throw new ApiError('Cannot reach MetroFlex. Check that FastAPI is running on port 8000.', 0)
+      throw new ApiError('Cannot reach the MetroFlex FastAPI service. Check your connection and try again.', 0)
     }
     if (!response.ok) {
       let detail
