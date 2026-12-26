@@ -81,3 +81,7 @@ from security_api import router as security_router
 
 app.include_router(security_router)
 install_security(app)
+
+# Optional exact-origin CORS and fail-fast deployment configuration.
+from deployment_config import configure_deployment
+configure_deployment(app)
